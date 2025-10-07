@@ -1,0 +1,82 @@
+
+body {
+
+    background-image: url(cafe.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    
+
+    
+    
+
+
+}
+
+.button {
+    background-color: chocolate;
+    text-align: center;
+    
+    padding: 15px 32px;
+    border-radius: 8px;
+    
+    font-size: 16px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+
+    border: 2px solid;
+    color: blueviolet;
+    float:  right;
+    
+    transition-duration: 0.4s;
+    cursor: pointer;
+
+
+}
+
+
+.button:hover {
+
+    background-color: burlywood;
+    color: whitesmoke;
+}
+
+#title {
+
+    font-family: fantasy;
+    font-size: large;
+    
+    padding: 30px;
+    text-align: center;
+    
+    border: none;
+    display: block;
+
+
+    font-size: 16px;
+    
+
+}
+
+.blurb {
+    margin: -20px;
+    height: 0;
+    font-weight: bold;
+    
+    padding: 5px 20px;
+    font-size: 1rem;
+
+    display: grid;
+    place-items: center;
+    font-family: fantasy;
+
+
+
+
+
+
+}
+
+
+
